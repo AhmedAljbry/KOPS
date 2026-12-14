@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="700" viewBox="0 0 1280 700" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+  <rect width="1280" height="700" rx="24" fill="#0b0b1f"/>
+  <text x="48" y="64" font-size="30" font-weight="700" fill="#ffffff">What KOPS does</text>
+  <text x="48" y="98" font-size="18" fill="#9aa0d6">Nine areas in one app, including an audit trail of admin actions.</text>
+  <g font-size="16" fill="#cfd3f5">
+    <rect x="48" y="130" width="380" height="160" rx="18" fill="#141436" stroke="#3ff2d2" stroke-opacity="0.5"/>
+    <text x="72" y="170" font-size="21" font-weight="700" fill="#3ff2d2">Overview &amp; health</text>
+    <text x="72" y="204">Service status, running and queued jobs,</text>
+    <text x="72" y="228">GPU utilization, observed workers,</text>
+    <text x="72" y="252">queue limit.</text>
+    <rect x="450" y="130" width="380" height="160" rx="18" fill="#141436" stroke="#3ff2d2" stroke-opacity="0.5"/>
+    <text x="474" y="170" font-size="21" font-weight="700" fill="#3ff2d2">Users &amp; devices</text>
+    <text x="474" y="204">Search by device or user ID, device</text>
+    <text x="474" y="228">details and issues, most active devices,</text>
+    <text x="474" y="252">block / unblock a device.</text>
+    <rect x="852" y="130" width="380" height="160" rx="18" fill="#141436" stroke="#3ff2d2" stroke-opacity="0.5"/>
+    <text x="876" y="170" font-size="21" font-weight="700" fill="#3ff2d2">Credits &amp; entitlement</text>
+    <text x="876" y="204">Credit ledger, reserved vs. consumed</text>
+    <text x="876" y="228">credits, manual adjustments, renew</text>
+    <text x="876" y="252">free credits, expiring subscriptions.</text>
+    <rect x="48" y="310" width="380" height="160" rx="18" fill="#141436" stroke="#ffb547" stroke-opacity="0.5"/>
+    <text x="72" y="350" font-size="21" font-weight="700" fill="#ffc46b">Revenue intelligence</text>
+    <text x="72" y="384">Revenue per active user and per cloud</text>
+    <text x="72" y="408">operation, cloud processing cost,</text>
+    <text x="72" y="432">revenue by ad format and country.</text>
+    <rect x="450" y="310" width="380" height="160" rx="18" fill="#141436" stroke="#ffb547" stroke-opacity="0.5"/>
+    <text x="474" y="350" font-size="21" font-weight="700" fill="#ffc46b">Monetization &amp; ads</text>
+    <text x="474" y="384">Global ads switch, production ads</text>
+    <text x="474" y="408">activation, ad requests / loads /</text>
+    <text x="474" y="432">impressions / failures.</text>
+    <rect x="852" y="310" width="380" height="160" rx="18" fill="#141436" stroke="#ffb547" stroke-opacity="0.5"/>
+    <text x="876" y="350" font-size="21" font-weight="700" fill="#ffc46b">Reports &amp; analytics</text>
+    <text x="876" y="384">Usage report, most used tools, tool</text>
+    <text x="876" y="408">analytics by date range, export and</text>
+    <text x="876" y="432">share as CSV.</text>
+    <rect x="48" y="490" width="380" height="160" rx="18" fill="#141436" stroke="#8fa6ff" stroke-opacity="0.6"/>
+    <text x="72" y="530" font-size="21" font-weight="700" fill="#8fa6ff">Operational alerts</text>
+    <text x="72" y="564">Alert policy and thresholds, push</text>
+    <text x="72" y="588">alerts on the admin's phone, test</text>
+    <text x="72" y="612">notification to a device.</text>
+    <rect x="450" y="490" width="380" height="160" rx="18" fill="#141436" stroke="#8fa6ff" stroke-opacity="0.6"/>
+    <text x="474" y="530" font-size="21" font-weight="700" fill="#8fa6ff">Configuration</text>
+    <text x="474" y="564">Versioned config with rollback,</text>
+    <text x="474" y="588">read-only mode for safe browsing.</text>
+    <rect x="852" y="490" width="380" height="160" rx="18" fill="#141436" stroke="#8fa6ff" stroke-opacity="0.6"/>
+    <text x="876" y="530" font-size="21" font-weight="700" fill="#8fa6ff">Security &amp; audit</text>
+    <text x="876" y="564">Multi-factor sign-in, admin sessions</text>
+    <text x="876" y="588">with sign-out and revoke, full</text>
+    <text x="876" y="612">administrative timeline.</text>
+  </g>
+</svg>
